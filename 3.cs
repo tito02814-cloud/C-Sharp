@@ -3,6 +3,6 @@ class Program
 {
     static void main()
     {
-        
+        wkwkw
     }
 }
