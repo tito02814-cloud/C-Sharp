@@ -1,12 +1,12 @@
 using System;
 class Program
 {
-    static string nama = "Artoym";
+    static string nama = "Artoym"; // fields
     static int hp1 = 100;
     static string mutant = "Demons";
     static int hp2 = 100;    
 
-    static void Main()
+    static void Main() // program
     {
         Console.WriteLine("=====================");
         Console.WriteLine("=== Battle System ===");
@@ -48,7 +48,7 @@ class Program
 
         Console.WriteLine("=====================");
     }
-
+    // method 
     static void ShowStatus()
     {
         Console.WriteLine("Nama:" + nama);

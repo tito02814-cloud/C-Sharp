@@ -2,12 +2,13 @@ using System;
 
 class Program
 {
-    static string Player = "Felixto";
+    static string Player = "Felixto"; //fields
     static int HP1 = 100;
+    static int potion = 3;
     static string Monster = "Slime";
     static int HP2 = 80;
 
-    static void Main()
+    static void Main() // program
     {
         Console.WriteLine("=====================================");
         Console.WriteLine("         BATTLE MONSTER ARENA        ");
@@ -23,46 +24,78 @@ class Program
         Console.WriteLine("2.Use potion");
         Console.WriteLine("=====================================");
 
-        Console.WriteLine("Pilihan 1");
+        Console.WriteLine("Pilihan:  ");
+        int pilihan = Convert.ToInt32(Console.ReadLine());
 
-        Console.WriteLine("Felixto menyerang Slime!");
-       
-        Console.WriteLine("Slime menerima 25 damage!");
+        if (pilihan == 1)
+        {
+            ShowPlayerAttack();
+            ShowStatus();
 
-        ShowPlayerAttack();
+            ShowMonsterAttack();
+            ShowStatus();
+        }
 
-        Console.WriteLine("Slime menyerang balik!");
-       
-        Console.WriteLine("Felixto menerima 10 damage!");
+        else if (pilihan == 2)
+        {
+            Usepotion();
+            ShowStatus();
 
-        ShowMonsterAttack();
+            ShowMonsterAttack();
+            ShowStatus();
+        }
 
-        Console.WriteLine("Player Use Potion");
-        Console.WriteLine("HP 90/100");
-
-        Usepotion();
+        else
+        {
+            Console.WriteLine("Pilih Aksi");
+        }
     }
 
-    static void ShowStatus()
+    static void ShowStatus() // method
     {
         Console.WriteLine("Player  :" +Player);
         Console.WriteLine("HP      :" +HP1);
+        Console.WriteLine("Potion  :" +potion);
         Console.WriteLine("Monster :" +Monster);
         Console.WriteLine("HP      :" +HP2);
     }
 
     static void ShowPlayerAttack()
     {
-        HP2 = HP1 - 25;
+        Console.WriteLine("Kamu Menyerang");
+        
+        HP2 = HP2 - 25;
+
+        Console.WriteLine("Damage 25");
     }
 
     static void ShowMonsterAttack()
     {
-        HP1 = HP2 - 10;
+        Console.WriteLine("Monster Menyerang Balik");
+        
+        HP1 = HP1 - 20;
+
+        Console.WriteLine("Kamu Terkena 20 Damage");
     }
 
     static void Usepotion()
     {
-        HP1 = HP1 + 15;
+        if (potion > 0)
+        {
+            HP1 = HP1 + 15;
+            potion = potion - 1;
+
+            if (HP1 > 100)
+            {
+                HP1 = 100;
+            }
+
+            Console.WriteLine("menggunakan Potion!");
+            Console.WriteLine("HP berhasil dipulihkan!");
+        }
+        else
+        {
+            Console.WriteLine("Potion Habis");
+        }   
     }
 }
