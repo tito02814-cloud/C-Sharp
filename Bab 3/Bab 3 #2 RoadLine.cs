@@ -8,7 +8,7 @@ class Program
         Console.WriteLine("========================");
         
         Console.Write("Masukan Nama Player: ");
-        string nama = Console.ReadLine();
+        string nama = Console.ReadLine();  // Console.Readline Buat Memasukkan Nama atau kelas.
 
         Console.Write("Masukan Kelas Player: ");
         string kelas = Console.ReadLine();

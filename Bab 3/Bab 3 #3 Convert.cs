@@ -11,7 +11,7 @@ class Program
         string nama = Console.ReadLine();
 
         Console.Write("Level: ");
-        int level = Convert.ToInt32(Console.ReadLine());
+        int level = Convert.ToInt32(Console.ReadLine()); //Convert buat Mengubah type data ya.
 
         Console.Write("Hp: ");
         int hp = Convert.ToInt32(Console.ReadLine());
