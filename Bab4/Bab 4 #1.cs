@@ -1,13 +1,17 @@
 using System;
+
 class Program
 {
     static void Main()
     {
-        serang("Slime", 25);
+        Heal(20);
+        Heal(50);
+        Heal(100);
     }
 
-    static void serang(string target, int damage)
+    static void Heal(int Heal)
     {
-        Console.WriteLine($"{target} Terkena {damage} Damage");
+        Console.WriteLine("Player Mendapatkan heal");
+        Console.WriteLine("Heal :" + Heal);
     }
 }
